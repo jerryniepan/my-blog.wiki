@@ -36,7 +36,7 @@
 
 ## 优化效果
 1. 内存可以得到快速释放，如下图优化前（上面）后（下面）对比    
-  ![优化前后内存占比.png](quiver-image-url/DDDB77D247CA09F2368A95CA8E8AB58E.png)
+  ![优化前后内存占比.png](http://p1.bpimg.com/567571/47ca09f2368a95ca.png)
 2. 最后一个图表渲染时间优化效果（忽略因录制软件造成的丢帧现象）    
   [最后一个图表渲染时间优化效果.gif](http://g.recordit.co/LLHQbXvYXE.gif)
 3. 图表复制优化效果（忽略因录制软件造成的丢帧现象）    
