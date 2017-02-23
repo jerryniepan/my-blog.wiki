@@ -52,9 +52,9 @@
 滚动时感到沉的感觉已解决，滚动过程中帧渲染率及其接近60fps，滚动时轻灵的感觉明显。
 解决办法：用will-change/translateZ属性把dashboard模块提升到单独的渲染层中
 线上滚动时的帧率，滚动时感觉较沉重，如下图：    
-![线上滚动时的帧率.gif](quiver-image-url/129EA5004906325DD3E12A06728B02BD.gif)    
+![优化前](http://i1.piimg.com/567571/4906325dd3e12a06.gif)    
 优化之后，滚动时的帧渲染率，滚动时较为轻灵，如下图：    
-![滚动时的帧渲染率.gif](quiver-image-url/EBB88C0C8BCB8910C3678BDBE81443FD.gif)    
+![优化后](http://i1.piimg.com/567571/8bcb8910c3678bdb.gif)   
 这个问题的解决多谢@李继成 同学的帮助和讨论。
 
 ## 引用与借鉴
